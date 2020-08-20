@@ -1,7 +1,11 @@
-The target of Sauron is improving the developing experience of Racket. The most painful things I think were:
+The target of Sauron is improving the developing experience of Racket. Sauron should be able to:
 
-1. Too many operations need to use the mouse(rename, jump to definition)
-2. DrRacket draws many arrows, but I don't need them, and they make DrRacket so slow
-3. Input LaTeX symbols quite inconvenience
-4. The up key cannot get the last expression in the interactive window(press F5)
-5. Cannot operate Git directly
+1. operate Git(TODO)
+2. fast
+3. convenience for any language variants to have(currently, only supports `#lang racket`)
+    1. auto-complete
+    2. jump to definition
+    3. jump to usage(selectable when many)
+    4. refactoring utils
+    5. error analyzing
+4. math & logic symbol(keep improving)
