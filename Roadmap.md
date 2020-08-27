@@ -3,11 +3,14 @@ The target of Sauron is improving the developing experience of Racket. Sauron sh
 1. operate Git(TODO)
 2. fast
 3. convenience for any language variants to have(currently, only supports `#lang racket`)
-    1. auto-complete
+    1. better auto-complete
     2. jump to definition
-    3. jump to usage(selectable when many)
+    3. jump to usage and must selectable, let it feels like what vscode/IntelliJ did
     4. open document
     5. refactoring utils
+        - rename
+        - ? extract function
+        - ? create structure from pair/list
     6. error analyzing
 4. math & logic symbol(keep improving)
 
