@@ -1,3 +1,3 @@
-- [QUESTION] How to show text when the mouse on-hover of text?
 - [QUESTION] though the click-back document said it should be removed, I found it didn't make any difference.
 - [NOTE] researching https://docs.racket-lang.org/framework/Racket.html#%28meth._%28%28%28lib._framework%2Fmain..rkt%29._racket~3atext~3c~25~3e%29._mark-matching-parenthesis%29%29
+- [NOTE] https://stackoverflow.com/questions/37583997/basic-code-editor-functionality-in-racket
