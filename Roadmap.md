@@ -1,11 +1,11 @@
 The target of Sauron is improving the developing experience of Racket. Sauron should be able to:
 
 1. operate Git(TODO)
-2. fast
+2. fast start time
 3. convenience for any language variants to have(currently, only supports `#lang racket`)
     1. auto-complete
     2. jump to definition
-    3. jump to usage and must selectable, let it feels like what vscode/IntelliJ did
+    3. jump to usage and must selectable
     4. open document
     5. refactoring utils
         - rename
