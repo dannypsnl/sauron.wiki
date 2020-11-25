@@ -1,6 +1,6 @@
 The target of Sauron is improving the developing experience of Racket. Sauron should be able to:
 
-1. operate Git(TODO)
+1. operate Git
 2. fast start time
 3. convenience for any language variants to have(currently, only supports `#lang racket`)
     1. auto-complete
