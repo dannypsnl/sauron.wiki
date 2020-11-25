@@ -15,8 +15,8 @@ The target of Sauron is improving the developing experience of Racket. Sauron sh
 4. structural editor
 5. Helper window
     - REPL
-    - terminal
-    - Debugger
+    - ? terminal
+    - ? debugger
 6. math & logic symbol(keep improving)
 
 About extendability, I want to use a logic programming language, for example, [racklog](https://docs.racket-lang.org/racklog/) to be the script language(maybe have to make one). The benefit is the two-way binding, the basic idea is from https://petevilter.me/post/datalog-typechecking/.
