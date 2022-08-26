@@ -1,2 +1,2 @@
-- [Document](https://racket-tw.github.io/sauron/)
+- [Document](https://docs.racket-lang.org/sauron/)
 - [Roadmap](https://github.com/racket-tw/sauron/wiki/Roadmap)
